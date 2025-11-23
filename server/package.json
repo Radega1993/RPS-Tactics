@@ -1,0 +1,17 @@
+{
+    "name": "rps-tactics-server",
+    "version": "1.0.0",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "dev": "node --watch index.js",
+        "start": "node index.js",
+        "simulate": "node bots/simulate.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "socket.io": "^4.6.1",
+        "cors": "^2.8.5",
+        "uuid": "^9.0.1"
+    }
+}

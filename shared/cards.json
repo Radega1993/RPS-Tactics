@@ -1,0 +1,132 @@
+{
+    "game_name": "RPS Tactics",
+    "description": "Microjuego táctico digital de Piedra-Papel-Tijeras con poderes y trampas.",
+    "cards": [
+        {
+            "id": "BASIC_ROCK_PESO_EXTRA",
+            "name": "Piedra - Peso extra",
+            "category": "basic",
+            "symbol": "rock",
+            "count": 6,
+            "effect_description": "Si esta carta empata en la batalla, ganas la ronda en lugar de empatar.",
+            "notes": "Cuenta como Piedra a efectos de ganar/perder."
+        },
+        {
+            "id": "BASIC_ROCK_LANZADA",
+            "name": "Piedra - Lanzada",
+            "category": "basic",
+            "symbol": "rock",
+            "count": 6,
+            "effect_description": "Si pierdes la batalla con esta carta, roba 1 carta del mazo.",
+            "notes": "Cuenta como Piedra a efectos de ganar/perder."
+        },
+        {
+            "id": "BASIC_PAPER_ENVOLVER",
+            "name": "Papel - Envolver",
+            "category": "basic",
+            "symbol": "paper",
+            "count": 6,
+            "effect_description": "Si ganas la batalla con esta carta, roba 1 carta del mazo.",
+            "notes": "Cuenta como Papel a efectos de ganar/perder."
+        },
+        {
+            "id": "BASIC_PAPER_FLEXIBLE",
+            "name": "Papel - Flexible",
+            "category": "basic",
+            "symbol": "paper",
+            "count": 6,
+            "effect_description": "Antes de revelar, puedes cambiar esta carta por otra de tu mano. La nueva carta es la que se revela y juega.",
+            "notes": "Cuenta como Papel a efectos de ganar/perder."
+        },
+        {
+            "id": "BASIC_SCISSORS_CORTE_RAPIDO",
+            "name": "Tijeras - Corte rápido",
+            "category": "basic",
+            "symbol": "scissors",
+            "count": 6,
+            "effect_description": "Si ganas la batalla con esta carta, recibes +1 punto adicional.",
+            "notes": "Cuenta como Tijeras a efectos de ganar/perder."
+        },
+        {
+            "id": "BASIC_SCISSORS_DOBLE_FILO",
+            "name": "Tijeras - Doble filo",
+            "category": "basic",
+            "symbol": "scissors",
+            "count": 6,
+            "effect_description": "Si pierdes la batalla con esta carta, el rival que te ha ganado no roba carta por efectos de otras habilidades.",
+            "notes": "Cuenta como Tijeras a efectos de ganar/perder."
+        },
+        {
+            "id": "SPECIAL_FIRE",
+            "name": "Carta de Fuego",
+            "category": "special",
+            "symbol": "fire",
+            "count": 3,
+            "effect_description": "Gana a su tipo contrario (como una Piedra, Papel o Tijeras mejorada según la carta). Además, si ganas, el rival al que derrotes descarta 1 carta de su mano.",
+            "notes": "A efectos de reglas base, sigue el ciclo Piedra-Papel-Tijeras. Debes definir en tu implementación a qué símbolo base equivale en cada diseño (por ejemplo Fuego-Piedra, Fuego-Papel, Fuego-Tijeras.)."
+        },
+        {
+            "id": "SPECIAL_DIVINE",
+            "name": "Carta Divina",
+            "category": "special",
+            "symbol": "divine",
+            "count": 3,
+            "effect_description": "Gana a su tipo contrario (como una versión mejorada de su símbolo base) y es inmune a trampas.",
+            "notes": "Cuenta como Piedra, Papel o Tijeras según la versión que definas visualmente, pero no puede ser afectada por cartas de trampa."
+        },
+        {
+            "id": "SPECIAL_GIGANTE",
+            "name": "Carta Gigante",
+            "category": "special",
+            "symbol": "giant",
+            "count": 3,
+            "effect_description": "Gana a su tipo contrario (como una versión mejorada de su símbolo base). Si en una batalla derrotas a 2 o más rivales, obtienes +2 puntos adicionales.",
+            "notes": "Cuenta como Piedra, Papel o Tijeras según la versión que definas visualmente."
+        },
+        {
+            "id": "TRAP_BLOQUEO",
+            "name": "Bloqueo",
+            "category": "trap",
+            "symbol": null,
+            "count": 2,
+            "effect_description": "Anula una trampa que te esté apuntando este turno. Si varios jugadores te juegan trampas, elige cuál anulas.",
+            "notes": "Se juega en la fase de Acción, no participa en la batalla como símbolo."
+        },
+        {
+            "id": "TRAP_INTERCAMBIO",
+            "name": "Intercambio",
+            "category": "trap",
+            "symbol": null,
+            "count": 2,
+            "effect_description": "Elige un jugador. Tú y ese jugador intercambiáis una carta elegida al azar de vuestras manos.",
+            "notes": "Se resuelve inmediatamente al jugarse. No participa en la batalla."
+        },
+        {
+            "id": "TRAP_ESPIA",
+            "name": "Espía",
+            "category": "trap",
+            "symbol": null,
+            "count": 2,
+            "effect_description": "Mira toda la mano de un jugador a tu elección.",
+            "notes": "Da información para futuras rondas. No modifica la batalla actual."
+        },
+        {
+            "id": "TRAP_SABOTAJE",
+            "name": "Sabotaje",
+            "category": "trap",
+            "symbol": null,
+            "count": 2,
+            "effect_description": "Elige un jugador. Ese jugador debe descartar la carta que iba a jugar en esta batalla y elegir otra carta de su mano para jugar.",
+            "notes": "Puedes forzar a un rival a no usar una carta clave en una ronda importante."
+        },
+        {
+            "id": "ULTRA_NUCLEAR",
+            "name": "Nuclear",
+            "category": "ultra",
+            "symbol": "nuclear",
+            "count": 1,
+            "effect_description": "Gana a todas las demás cartas en la batalla. Otorga +1 punto por cada jugador en la ronda (incluyéndote a ti). Después de resolver la batalla, descarta TODA tu mano.",
+            "notes": "Solo hay 1 por mazo. Uso de alto impacto y alto riesgo."
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "name": "rps-tactics",
+    "version": "1.0.0",
+    "description": "MVP Online de RPS Tactics - Juego táctico de Piedra-Papel-Tijeras",
+    "main": "server/index.js",
+    "scripts": {
+        "dev": "concurrently \"npm run server\" \"npm run client\"",
+        "server": "cd server && npm run dev",
+        "client": "cd client && npm run dev",
+        "build": "cd client && npm run build",
+        "start": "cd server && npm start"
+    },
+    "keywords": [
+        "game",
+        "rps",
+        "tactics",
+        "multiplayer"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
